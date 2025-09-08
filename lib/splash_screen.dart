@@ -27,7 +27,7 @@ class _SplashScreenState extends State<SplashScreen>
     _animationController.forward();
 
     // Navigate to converter screen after 4 seconds
-    Future.delayed(const Duration(seconds: 10), () {
+    Future.delayed(const Duration(seconds: 4), () {
       if (mounted) {
         Navigator.of(context).pushReplacement(
           MaterialPageRoute(builder: (context) => const ConverterScreen()),
@@ -125,19 +125,17 @@ class _SplashScreenState extends State<SplashScreen>
                           fontWeight: FontWeight.w600,
                         ),
                       ),
-
                       const SizedBox(height: 16),
-
-                      // Student 1
-                      _buildStudentInfo('Razak Samuel', 'BTIT240000'),
+                      _buildStudentInfo('RAZAK SAMUEL', 'BTIT240070'),
                       const SizedBox(height: 12),
-
-                      // Student 2
-                      _buildStudentInfo('Mustapha Abdul-Rashid', 'BTIT220142'),
+                      _buildStudentInfo('YAKUBU TAHIRU', 'BTIT240344'),
                       const SizedBox(height: 12),
-
-                      // Student 3
-                      _buildStudentInfo('Baako Isaak', 'BTIT230000'),
+                      _buildStudentInfo('LAGAN WISDOM BALA', 'BTIT240270'),
+                      const SizedBox(height: 12),
+                      _buildStudentInfo('OSMAN SUBURU', 'BTIT240271'),
+                      const SizedBox(height: 12),
+                      _buildStudentInfo('MUSTAPHA SUALIHU', 'BTIT240158'),
+                      const SizedBox(height: 12),
                     ],
                   ),
                 ),
